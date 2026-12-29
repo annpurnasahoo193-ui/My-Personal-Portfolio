@@ -4,31 +4,31 @@ I am a B.Tech Computer Science Engineering(Artificial Intelligence & Machine Lea
 Passionate about AI/ML and Software Development.
 
 Technologies Used:
--HTML5
--CSS3
--JavaScript
--Typed.JS
+-HTML5,
+-CSS3,
+-JavaScript,
+-Typed.JS,
 
 Tools Used:
-Visual Studio Code
-GitHub
-Web Browser
+Visual Studio Code,
+GitHub,
+Web Browser,
 
 Key Concepts:
-Responsive Web Design
-CSS Flexbox and Grid
-Media Queries
-CSS Hover Effects and Transitions
-HTML Semantic Elements
-JavaScript Library Integration
+Responsive Web Design,
+CSS Flexbox and Grid,
+Media Queries,
+CSS Hover Effects and Transitions,
+HTML Semantic Elements,
+JavaScript Library Integration,
 
 Features
--About Me
--Education
--Skills
--Projects
--Contact Information
--Resume Download
+-About Me,
+-Education,
+-Skills,
+-Projects,
+-Contact Information,
+-Resume Download,
 
 Author
 Annpurna Sahoo
